@@ -1,0 +1,1 @@
+./checker.sh -c Desktop/bm.conf
